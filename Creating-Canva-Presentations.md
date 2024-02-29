@@ -6,9 +6,9 @@
 ## Creating a Presentation
 Canva is a great alternative to Microsoft PowerPoint for those who may not have an Office Subscription. It is an online, browser-based editor that allows for the creation of slide decks, mockups, and even logo creation.
 
-### This guide is helpful for:
+### This guide is helpful for those who want to learn about:
 - Creating an account
-- Learning the elements
+- Uncovering the elements
 - Navigating the menus
 - Utilizing hidden tools
 
